@@ -17,7 +17,7 @@ const sha256Sync = require('sha256Sync');
 
 const eventData = getAllEventData();
 const useOptimisticScenario = isUIFieldTrue(data.useOptimisticScenario);
-const API_VERSION = '26.0';
+const API_VERSION = '27.0';
 
 if (shouldExitEarly(data, eventData)) {
   return data.gtmOnSuccess();

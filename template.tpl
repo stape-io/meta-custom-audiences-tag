@@ -643,7 +643,7 @@ const sha256Sync = require('sha256Sync');
 
 const eventData = getAllEventData();
 const useOptimisticScenario = isUIFieldTrue(data.useOptimisticScenario);
-const API_VERSION = '26.0';
+const API_VERSION = '27.0';
 
 if (shouldExitEarly(data, eventData)) {
   return data.gtmOnSuccess();
@@ -1887,7 +1887,7 @@ setup: |-
     return target;
   }
 
-  const EXPECTED_META_API_VERSION = '26.0';
+  const EXPECTED_META_API_VERSION = '27.0';
 
   const EXPECTED_SINGLE_USER_REQUEST_BODY_OWN_AUTH = {
     payload: {
@@ -2097,6 +2097,9 @@ setup: |-
 
 
 ___NOTES___
+
+2026-12-30 - Change Notes:
+  - Bump API version to 27.0, keeping the tag on the latest Meta API version; the request payload is unchanged
 
 2026-11-24 - Change Notes:
   - Updated API to v26
